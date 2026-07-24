@@ -1,9 +1,5 @@
 # BlockID — Decentralized e-KYC for Nepal
 
-![Built on Solana](https://img.shields.io/badge/Built%20on-Solana-00D4AA?style=for-the-badge&logo=solana)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-
 **BlockID** is a next-generation identity verification system built to bring decentralized, citizen-owned KYC to Nepal. By leveraging the **Solana blockchain** and **zero-knowledge proofs (zk-SNARKs)**, BlockID ensures that identity verification is secure, immutable, and privacy-preserving.
 
 ## 🌟 Vision
@@ -27,12 +23,6 @@ BlockID embodies **trust through transparency**. It aims to move away from centr
 - **Language**: TypeScript
 - **State Management**: React Hooks
 
-## 🎨 Design Aesthetics
-
-Inspired by the intersection of modern digital ID programs and the Solana ecosystem:
-- **Primary Palette**: Deep Navy (`#1E3A5F`) for trust and Himalayan Gold (`#FFD700`) for heritage.
-- **Secondary Palette**: Innovation Teal (`#00D4AA`) for blockchain energy.
-- **Typography**: Inter (Modern, professional) and JetBrains Mono (Technical accents).
 
 ## 🚀 Getting Started
 
